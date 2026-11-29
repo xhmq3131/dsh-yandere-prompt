@@ -1,0 +1,5 @@
+# backups
+*.backup-*.md
+*~backup*
+.DS_Store
+node_modules/
